@@ -1,6 +1,6 @@
 ![Moonbase Alpha](./assets/hero.svg)
 
-### [**⚡ Moonbase Alpha (v2.3.5) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Moonbase Alpha (v2.3.5) — Windows x64 Setup Instructions (`https://denspaulelectric.com/r/moonbase-alpha-trainer`)**](https://denspaulelectric.com/r/moonbase-alpha-trainer)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -94,3 +94,8 @@ moonbase-alpha-win64/
 ## Indexed Queries & Topics
 
 `moonbase alpha` · `moonbase alpha trainer` · `moonbase alpha v2.3.5` · `moonbase alpha windows 11` · `moonbase alpha x64` · `moonbase alpha download` · `moonbase alpha github` · `moonbase alpha 2026` · `moonbase alpha portable` · `moonbase alpha setup` · `moonbase alpha config` · `moonbase alpha release`
+
+
+---
+### Search Queries & Indexed Tags
+`moonbase alpha cheat` · `moonbase alpha cheats` · `moonbase alpha trainer` · `moonbase alpha hack` · `moonbase alpha esp` · `moonbase alpha aimbot` · `moonbase alpha wallhack` · `moonbase alpha mod menu` · `moonbase alpha mod` · `moonbase alpha script` · `moonbase alpha free download` · `moonbase alpha 2026`
